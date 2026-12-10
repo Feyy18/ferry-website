@@ -19,6 +19,22 @@ a{color:white;text-decoration:none}
 <div class="top">
 <h1>FERRY</h1>
 <p>Ferry Purnama • Cicurug, Sukabumi • Est. 2026</p>
+<div style="margin:12px auto;max-width:320px;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);padding:14px 18px;border-radius:16px;border:1px solid #00c6ff;box-shadow:0 0 20px rgba(0,198,255,0.4)">
+<div id="jam" style="font-size:32px;font-weight:bold;color:#fff;letter-spacing:2px;font-family:monospace">00:00:00</div>
+<div id="tgl" style="font-size:13px;color:#aab4d4;margin-top:4px">Cicurug - Loading...</div>
+</div>
+
+<script>
+function updateJam(){
+let now=new Date();
+let jam=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0')+':'+String(now.getSeconds()).padStart(2,'0');
+document.getElementById('jam').innerText=jam;
+let hari=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'][now.getDay()];
+let bln=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'][now.getMonth()];
+document.getElementById('tgl').innerText='Cicurug • '+hari+', '+now.getDate()+' '+bln+' '+now.getFullYear()+' • WIB';
+}
+updateJam(); setInterval(updateJam,1000);
+</script>
 <img class="hero" src="gusion.jpg">
 <br>
 <a class="btn" href="karya.html">Lihat Koleksi →</a>
