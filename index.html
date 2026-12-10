@@ -35,5 +35,18 @@ fetch('https://abacus.jasoncameron.dev/hit/ferry-website-2026')
 .then(d=>{document.getElementById('count').innerText=(d.value+1250).toLocaleString('id-ID')})
 .catch(()=>{document.getElementById('count').innerText='1.250'})
 </script>
+<canvas id="stars" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999"></canvas>
+<script>
+const c=document.getElementById('stars');const x=c.getContext('2d');let W,H,stars=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight}
+rs();addEventListener('resize',rs);
+for(let i=0;i<70;i++) stars.push({x:Math.random()*2000,y:Math.random()*2000,r:Math.random()*1.5+0.5,s:Math.random()*0.5+0.2});
+function draw(){
+x.clearRect(0,0,W,H);x.fillStyle='white';
+stars.forEach(s=>{x.beginPath();x.arc(s.x%W,s.y%H,s.r,0,7);x.fill();s.y+=s.s;s.x-=s.s*0.5;
+if(Math.random()<0.002){x.fillStyle='#00c6ff';x.fillRect(s.x,s.y,80,2);x.fillStyle='white';}
+});
+requestAnimationFrame(draw)}draw();
+</script>
 </body>
 </html>
