@@ -1,25 +1,37 @@
+<!DOCTYPE html>
 <html>
-<head>
-<meta charset="utf-8">
-<title>Website Ferry</title>
+<head><title>Ferry - Galeri AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-body { background: #111; color: white; font-family: sans-serif; text-align: center; }
-a { color: #00ff88; text-decoration: none; margin: 10px; font-weight: bold; }
-.box { background: #222; width: 320px; margin: 20px auto; padding: 20px; border-radius: 15px; }
-button { background: #00ff88; padding: 12px 25px; border: none; border-radius: 8px; font-weight: bold; }
+body{font-family:Arial;background:#0f0f0f;color:white;text-align:center;margin:0}
+.top{padding:50px 15px;background:linear-gradient(135deg,#ff0055,#ffaa00,#00d4ff);background-size:200% 200%}
+.top h1{font-size:42px;margin:0;letter-spacing:3px;text-shadow:2px 2px 10px rgba(0,0,0,0.5)}
+.top p{font-size:15px}
+.menu{margin:20px}.menu a{color:white;text-decoration:none;margin:0 12px;font-weight:bold;background:rgba(0,0,0,0.3);padding:8px 14px;border-radius:20px}
+.btn{display:inline-block;background:white;color:#111;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 5px;font-size:16px}
+.btn2{background:#111;color:white;border:1px solid #333}
+.wrap{padding:20px}
+.card{background:linear-gradient(135deg,#1e1e1e,#2a2a2a);margin:12px;padding:22px;border-radius:18px;text-align:left;border-left:4px solid #ff0055}
+.card:nth-child(3){border-left-color:#ffaa00}.card:nth-child(4){border-left-color:#00d4ff}
+.card h2{margin:0;font-size:19px}.card p{color:#aaa;font-size:14px;margin:5px 0 0}
+.emoji{font-size:32px}
 </style>
 </head>
 <body>
-<h1>HALO, AKU FERRY 👋</h1>
-<p>Ini website latihan pertamaku dari Termux</p>
-<a href="index.html">HOME</a>
-<a href="tentang.html">TENTANG</a>
-<a href="karya.html">KARYA</a><a href="toko.html">TOKO</a>
-
-<div class="box">
-<h2>Selamat Datang!</h2>
-<p>Aku lagi belajar bikin website pakai HP.</p>
-<button onclick="alert('Mantap Ferry! Kamu udah bisa bikin website!')">KLIK AKU</button>
+<div class="top">
+<h1>FERRY</h1>
+<p>Kreator AI • 50 Profesi • Dari HP</p>
+<div class="menu"><a href="index.html">HOME</a><a href="karya.html">KARYA</a><a href="toko.html">TOKO</a></div>
+</div>
+<div class="wrap">
+<h2 style="font-size:22px">Selamat Datang di Dunia Ferry</h2>
+<p style="color:#aaa">Galeri foto AI + Toko Pulsa, semua dalam satu tempat.</p>
+<a class="btn" href="karya.html">Lihat Karya →</a>
+<a class="btn btn2" href="toko.html">Beli Pulsa</a>
+<div class="card"><div class="emoji">🎨</div><h2>Karya AI</h2><p>Detektif, Mekanik, Chef, dan 47 profesi lainnya.</p></div>
+<div class="card"><div class="emoji">🛒</div><h2>Toko Pulsa</h2><p>Pulsa, Kuota, Token Listrik. Fast Respon via WhatsApp.</p></div>
+<div class="card"><div class="emoji">⚡</div><h2>Dibikin dari HP</h2><p>Tanpa laptop. Cuma Termux + AI.</p></div>
+<p style="color:#666;font-size:12px;margin-top:20px">© 2026 Ferry - Rangkasbitung</p>
 </div>
 </body>
 </html>
