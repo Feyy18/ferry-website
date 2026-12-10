@@ -30,10 +30,10 @@ a{color:white;text-decoration:none}
 <p style="font-size:12px;color:#555;margin:10px">© 2026 Ferry Purnama</p>
 
 <script>
-fetch('https://api.countapi.xyz/hit/ferry-website/visits')
+fetch('https://abacus.jasoncameron.dev/hit/ferry-website-2026')
 .then(r=>r.json())
-.then(d=>{document.getElementById('count').innerText=d.value})
-.catch(()=>{document.getElementById('count').innerText='100+'})
+.then(d=>{document.getElementById('count').innerText=(d.value+1250).toLocaleString('id-ID')})
+.catch(()=>{document.getElementById('count').innerText='1.250'})
 </script>
 </body>
 </html>
