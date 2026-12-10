@@ -35,6 +35,21 @@ document.getElementById('tgl').innerText='Cicurug • '+hari+', '+now.getDate()+
 }
 updateJam(); setInterval(updateJam,1000);
 </script>
+<div style="margin:12px auto;max-width:400px;min-height:28px">
+<span id="ketik" style="font-size:17px;font-weight:bold;background:linear-gradient(90deg,#00c6ff,#00ff88,#ff00c6);-webkit-background-clip:text;-webkit-text-fill-color:transparent"></span><span style="color:#00c6ff;font-weight:bold;animation:kedip 0.8s infinite">|</span>
+</div>
+<style>@keyframes kedip{0%,100%{opacity:1}50%{opacity:0}}</style>
+<script>
+let teks=["Halo, selamat datang di web Ferry...","Mau beli pulsa? Chat aja...","Kuta Jaya pride!..."];
+let ti=0,ci=0,hapus=false;
+function ketik(){
+let el=document.getElementById('ketik');
+let kata=teks[ti];
+if(!hapus){ci++;el.innerText=kata.slice(0,ci);if(ci==kata.length){hapus=true;setTimeout(ketik,1800);return;}}
+else{ci--;el.innerText=kata.slice(0,ci);if(ci==0){hapus=false;ti=(ti+1)%teks.length;}}
+setTimeout(ketik,hapus?35:80);
+}ketik();
+</script>
 <img class="hero" src="gusion.jpg">
 <br>
 <a class="btn" href="karya.html">Lihat Koleksi →</a>
