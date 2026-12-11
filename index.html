@@ -6,7 +6,9 @@
 body{margin:0;background:#050a1f;color:white;font-family:sans-serif;text-align:center}
 h1{font-size:55px;letter-spacing:6px;margin:15px 0 0;text-shadow:0 0 20px #00c6ff}
 .sub{color:#aaa;margin:5px}
-.hero img{width:92%;border-radius:20px;margin:15px 0;box-shadow:0 0 20px #00c6ff}
+.hero{overflow:hidden;border-radius:20px;margin:15px}
+.hero img{width:100%;border-radius:20px;box-shadow:0 0 20px #00c6ff;animation:gerak 6s ease-in-out infinite alternate}
+@keyframes gerak{from{transform:scale(1)}to{transform:scale(1.15)}}
 .card{background:#0d1330;margin:15px;border-radius:20px;padding:20px;text-align:left}
 .card h2{margin:0;font-size:20px}
 .card p{color:#aaa;margin:8px 0}
