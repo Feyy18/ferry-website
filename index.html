@@ -1,84 +1,72 @@
-<!DOCTYPE html>
 <html>
-<head><title>Ferry Purnama</title>
+<head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FERRY - Ferry Purnama</title>
 <style>
-body{font-family:Arial;background:#0a0e1a;color:white;text-align:center;margin:0;padding:0}
-.top{padding:35px 15px 10px;background:linear-gradient(180deg,#0a0e1a,#141b33)}
-h1{font-size:38px;letter-spacing:3px;margin:0;text-shadow:0 0 20px #00c6ff}
-p{color:#aab4d4;font-size:14px}
-img.hero{width:90%;max-width:340px;border-radius:18px;margin:20px 0;box-shadow:0 0 30px #00c6ff55;border:1px solid #2a3555}
-.btn{display:inline-block;background:white;color:#111;padding:12px 22px;margin:8px;border-radius:25px;text-decoration:none;font-weight:bold;font-size:14px}
-.btn2{display:inline-block;background:transparent;color:white;padding:12px 22px;margin:8px;border-radius:25px;text-decoration:none;font-weight:bold;font-size:14px;border:1px solid #444}
-.card{border-top:1px solid #222;padding:18px 0;text-align:left;max-width:320px;margin:auto}
-.card h2{font-size:17px;margin:0}.card p{margin:5px 0 0}
-a{color:white;text-decoration:none}
+body{margin:0;background:#050a1f;color:white;font-family:sans-serif;text-align:center;overflow-x:hidden}
+.stars{position:fixed;top:0;left:0;width:100%;height:100%;background-image:radial-gradient(white 1px, transparent 1px);background-size:50px 50px;opacity:.4;z-index:-1}
+h1{font-size:55px;letter-spacing:5px;margin:10px 0 0;text-shadow:0 0 20px #00c6ff}
+.sub{color:#aaa}
+.jam{background:rgba(0,255,200,.1);border:1px solid #00ffcc;border-radius:15px;padding:15px;margin:15px;font-size:32px;font-weight:bold}
+.hero img{width:90%;border-radius:20px;box-shadow:0 0 20px #00c6ff}
+.btn{background:white;color:black;padding:12px 20px;border-radius:30px;display:inline-block;margin:5px;text-decoration:none;font-weight:bold}
+.btn2{border:1px solid #555;padding:12px 20px;border-radius:30px;display:inline-block;margin:5px;text-decoration:none;color:white}
+.btn-hijau{background:#00ff88;color:black;padding:14px 25px;border-radius:12px;display:inline-block;margin:10px;text-decoration:none;font-weight:bold;font-size:17px}
+.card{background:#0d1330;margin:15px;border-radius:15px;padding:20px;text-align:left;border:1px solid #222}
+.card h2{margin:0}
+.harga{color:#00ff88;font-size:20px;font-weight:bold}
+.order{background:#25D366;color:white;padding:10px 18px;border-radius:10px;display:inline-block;text-decoration:none;font-weight:bold;margin-top:10px}
+img.contoh{width:100%;border-radius:10px;margin-top:10px}
 </style>
 </head>
 <body>
-<div class="top">
+<div class="stars"></div>
 <h1>FERRY</h1>
-<p>Ferry Purnama • Cicurug, Sukabumi • Est. 2026</p>
-<div style="margin:12px auto;max-width:320px;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);padding:14px 18px;border-radius:16px;border:1px solid #00c6ff;box-shadow:0 0 20px rgba(0,198,255,0.4)">
-<div id="jam" style="font-size:32px;font-weight:bold;color:#fff;letter-spacing:2px;font-family:monospace">00:00:00</div>
-<div id="tgl" style="font-size:13px;color:#aab4d4;margin-top:4px">Cicurug - Loading...</div>
-</div>
+<p class="sub">Ferry Purnama • Cicurug, Sukabumi • Est. 2026</p>
 
-<script>
-function updateJam(){
-let now=new Date();
-let jam=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0')+':'+String(now.getSeconds()).padStart(2,'0');
-document.getElementById('jam').innerText=jam;
-let hari=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'][now.getDay()];
-let bln=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'][now.getMonth()];
-document.getElementById('tgl').innerText='Cicurug • '+hari+', '+now.getDate()+' '+bln+' '+now.getFullYear()+' • WIB';
-}
-updateJam(); setInterval(updateJam,1000);
-</script>
-<div style="margin:12px auto;max-width:400px;min-height:28px">
-<span id="ketik" style="font-size:18px;font-weight:bold;font-family:'Courier New',monospace;color:#00ff41;text-shadow:0 0 10px #00ff41,0 0 20px #00ff41"></span><span style="color:#00ff41;font-weight:bold;animation:kedip 0.8s infinite">|</span>
-</div>
-<style>@keyframes kedip{0%,100%{opacity:1}50%{opacity:0}}</style>
-<script>
-let teks=["Halo, selamat datang di web Ferry...","Mau beli pulsa? Chat aja...","Kuta Jaya pride!..."];
-let ti=0,ci=0,hapus=false;
-function ketik(){
-let el=document.getElementById('ketik');
-let kata=teks[ti];
-if(!hapus){ci++;el.innerText=kata.slice(0,ci);if(ci==kata.length){hapus=true;setTimeout(ketik,1800);return;}}
-else{ci--;el.innerText=kata.slice(0,ci);if(ci==0){hapus=false;ti=(ti+1)%teks.length;}}
-setTimeout(ketik,hapus?35:80);
-}ketik();
-</script>
-<img class="hero" src="gusion.jpg">
+<div class="jam"><span id="jam">03:35:18</span><div style="font-size:14px;font-weight:normal;color:#aaa">Cicurug • Sabtu, 12 Des 2026 • WIB</div></div>
+<p style="color:#00ff88">Kuta Jaya</p>
+
+<div class="hero"><img src="gusion.jpg"></div>
 <br>
 <a class="btn" href="karya.html">Lihat Koleksi →</a>
 <a class="btn2" href="toko.html">Beli Pulsa</a>
-<a href="jasa.html" style="background:#00ff88;color:black;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:bold;display:inline-block;margin-top:10px">BUKA JASA EDIT - 5rb AJA</a>
-</div>
-<div class="card"><h2>Koleksi Saya</h2><p>Detektif, Mekanik, Chef, dan koleksi foto lainnya.</p></div>
-<div class="card"><h2>Toko Ferry Pulsa</h2><p>Pulsa, Kuota, Token Listrik. Amanah, Cepat, Terpercaya.</p><
-<p style="font-size:18px;color:#fff;margin:10px">👀 Web ini udah dilihat <span id="count" style="color:#00ff88;font-weight:bold;font-size:24px">...</span> kali! 🔥</p>
-<p style="font-size:12px;color:#555;margin:10px">© 2026 Ferry Purnama</p>
+<br>
+<a class="btn-hijau" href="#jasa">BUKA JASA EDIT - 5rb AJA ↓</a>
 
+<div class="card">
+<h2>Koleksi Saya</h2>
+<p style="color:#aaa">Detektif, Mekanik, Chef, dan koleksi foto lainnya.</p>
+</div>
+
+<div class="card">
+<h2>Toko Ferry Pulsa</h2>
+<p style="color:#aaa">Pulsa, Kuota, Token Listrik. Amanah, Cepat, Terpercaya.</p>
+<a class="btn" href="toko.html">Beli Pulsa Sekarang</a>
+</div>
+
+<div class="card" id="jasa" style="border:1px solid #00ff88">
+<h2>🔥 JASA EDIT CEPAT</h2>
+<p style="color:#aaa">Murah, Cepat, Langsung Jadi! Bayar via DANA</p>
+<hr style="border-color:#222">
+<p>📄 <b>CV Lamaran Kerja</b></p>
+<p class="harga">10rb - Jadi 30 Menit</p>
+<a class="order" href="https://wa.me/6283875174402?text=Halo%20Feri,%20mau%20order%20CV">ORDER CV</a>
+<hr style="border-color:#222">
+<p>📸 <b>Foto AI Keren</b></p>
+<p class="harga">5rb - Jadi 10 Menit</p>
+<a class="order" href="https://wa.me/6283875174402?text=Halo%20Feri,%20mau%20order%20Foto%20AI">ORDER FOTO AI</a>
+<hr style="border-color:#222">
+<p>💌 <b>Undangan Digital</b></p>
+<p class="harga">15rb - Jadi 1 Jam</p>
+<img class="contoh" src="undangan.jpg">
+<a class="order" href="https://wa.me/6283875174402?text=Halo%20Feri,%20mau%20order%20Undangan">ORDER UNDANGAN</a>
+</div>
+
+<p>👀 Web ini udah dilihat <b style="color:#00ff88;font-size:20px">1.250</b> kali!</p>
+<br>
 <script>
-fetch('https://abacus.jasoncameron.dev/hit/ferry-website-2026')
-.then(r=>r.json())
-.then(d=>{document.getElementById('count').innerText=(d.value+1250).toLocaleString('id-ID')})
-.catch(()=>{document.getElementById('count').innerText='1.250'})
-</script>
-<canvas id="stars" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999"></canvas>
-<script>
-const c=document.getElementById('stars');const x=c.getContext('2d');let W,H,stars=[];
-function rs(){W=c.width=innerWidth;H=c.height=innerHeight}
-rs();addEventListener('resize',rs);
-for(let i=0;i<70;i++) stars.push({x:Math.random()*2000,y:Math.random()*2000,r:Math.random()*1.5+0.5,s:Math.random()*0.5+0.2});
-function draw(){
-x.clearRect(0,0,W,H);x.fillStyle='white';
-stars.forEach(s=>{x.beginPath();x.arc(s.x%W,s.y%H,s.r,0,7);x.fill();s.y+=s.s;s.x-=s.s*0.5;
-if(Math.random()<0.002){x.fillStyle='#00c6ff';x.fillRect(s.x,s.y,80,2);x.fillStyle='white';}
-});
-requestAnimationFrame(draw)}draw();
+setInterval(()=>{let d=new Date();document.getElementById('jam').innerText=d.toLocaleTimeString('id-ID')},1000)
 </script>
 </body>
 </html>
